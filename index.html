@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>IA Texto para Videoclipe</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: #fff;
+      padding: 20px;
+    }
+    textarea, select, button {
+      width: 100%;
+      margin-top: 10px;
+      padding: 12px;
+      font-size: 16px;
+    }
+    button {
+      background: #e11d48;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎬 IA Texto → Videoclipe</h1>
+  <p>Cole a letra da música e gere um videoclipe com dublagem automática.</p>
+
+  <textarea id="lyrics" placeholder="Cole aqui a letra da música..."></textarea>
+
+  <select id="style">
+    <option>3D Disney</option>
+    <option>Anime Cinematográfico</option>
+    <option>Realista Cinematográfico</option>
+    <option>Cartoon Infantil</option>
+  </select>
+
+  <button onclick="gerarVideo()">Gerar Videoclipe</button>
+
+  <p id="status">Status: Idle</p>
+
+  <script>
+    function gerarVideo() {
+      document.getElementById("status").innerText = "Status: Gerando vídeo com IA...";
+      setTimeout(() => {
+        document.getElementById("status").innerText = "Status: Vídeo gerado com sucesso (simulação)";
+      }, 3000);
+    }
+  </script>
+
+</body>
+</html>
